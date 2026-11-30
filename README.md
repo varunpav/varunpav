@@ -14,7 +14,7 @@
 
 ### About me
 
-I'm a software engineer focused on ML systems, backend services, and full-stack apps.
+I'm a software engineer focused on ML systems, backend services, and full-stack apps. 
 
 - Helped support backend services for Oracle's AI Data Platform (Jupyter notebooks + CodeAssist)
 - ML and AWS data pipelines at CACI International Inc
@@ -22,6 +22,8 @@ I'm a software engineer focused on ML systems, backend services, and full-stack 
 - MS in CS (Machine Learning) at Georgia Tech, BS in CS at UVA
 - Data Science Minor @ UVA (Some cool ipynbs in my Repos list)
 - Cybersecurity Focal Path completion @ UVA (Security is important)
+
+I particularly enjoy building full-stack apps that are practical to my personal use or circumvent having to pay for premium services when I can build my own replica. 
 
 ### Tech stack
 
