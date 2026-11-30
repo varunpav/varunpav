@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Varun%20Pavuloori&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20ML%20%E2%80%A2%20Full-stack&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=4FC3F7&center=true&vCenter=true&width=560&lines=AI+platform+engineering+%40+Oracle;MS+CS+(ML)+%40+Georgia+Tech;BS+CS+%40+UVA;I+learn+by+building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=4FC3F7&center=true&vCenter=true&width=560&lines=AI+platform+engineering+%40+Oracle;MS+CS+(ML+Specialization)+%40+Georgia+Tech;BS+CS+%40+UVA;I+learn+by+building" alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/varun-pavuloori/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
