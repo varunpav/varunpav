@@ -26,7 +26,7 @@ I'm a software engineer focused on ML systems, backend services, and full-stack 
 ### Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,cpp,react,nextjs,rust,fastapi,postgres,pytorch,tensorflow,pytorch,sklearn,aws,docker,kubernetes&perline=8" />
+  <img src="https://skillicons.dev/icons?i=python,java,ts,cpp,react,nextjs,rust,fastapi,postgres,pytorch,tensorflow,sklearn,aws,oci,docker,kubernetes&perline=8" />
 </p>
 
 ### Projects
