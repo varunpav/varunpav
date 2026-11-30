@@ -34,12 +34,3 @@ I'm a software engineer focused on ML systems, backend services, and full-stack 
 | [**Sentry**](https://github.com/varunpav/sentry) | Finance dashboard with per-user ML fraud detection | FastAPI, Next.js, Postgres, Plaid |
 | [**Flow State**](https://github.com/varunpav/flow-state) | Desktop app for hydration tracking and focus timers | Tauri, Rust, TypeScript |
 | [**Syllabus Scanner**](https://github.com/varunpav/syllabus-scanner) | Turns syllabi into calendar events with 4 LLMs | Python, React, Google Calendar API |
-
-### Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=varunpav&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varunpav&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%"/>
