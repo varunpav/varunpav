@@ -20,6 +20,8 @@ I'm a software engineer focused on ML systems, backend services, and full-stack 
 - ML and AWS data pipelines at CACI International Inc
 - HPC deep learning research with CosmoFlow on 5 TB of dark matter data at UVA
 
+<br>
+  
 - Pursuing Masters in CS (Machine Learning Specialization) at Georgia Tech
 - Bachelors of Science in CS at UVA (C/O '25)
 - Data Science Minor @ UVA (Some cool ipynbs in my Repos list)
